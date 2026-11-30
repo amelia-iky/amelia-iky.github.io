@@ -24,7 +24,6 @@
       }
 
       :root {
-        /* DAY THEME – biru + putih */
         --bg: #e5f0ff;
         --bg-gradient: radial-gradient(
           circle at top,
@@ -36,17 +35,16 @@
         --card: #ffffff;
         --card-dark: #edf3ff;
 
-        --text-main: #0f172a; /* navy */
-        --text-muted: #64748b; /* abu kebiruan */
+        --text-main: #0f172a;
+        --text-muted: #64748b;
 
-        --accent: #2563eb; /* blue-600 */
-        --accent-soft: #bfdbfe; /* blue-200 */
+        --accent: #2563eb;
+        --accent-soft: #bfdbfe;
 
         --radius-lg: 26px;
         --radius-md: 18px;
       }
 
-      /* NIGHT THEME – biru gelap */
       body.night-theme {
         --bg: #020617;
         --bg-gradient: radial-gradient(
@@ -93,7 +91,6 @@
         position: relative;
       }
 
-      /* sparkle background – biru lembut */
       .wrapper::before,
       .wrapper::after {
         content: "";
@@ -136,7 +133,6 @@
         }
       }
 
-      /* ANIMASI POPUP */
       @keyframes fadeUp {
         from {
           opacity: 0;
@@ -395,7 +391,6 @@
         margin-bottom: 4px;
       }
 
-      /* PROJECT BUTTONS */
       .project-links {
         margin-top: 12px;
         display: flex;
@@ -570,7 +565,7 @@
 
       <!-- MAIN CARD -->
       <section class="main-card fade-up" style="animation-delay: 0.25s">
-        <!-- MENU (tab = scroll) -->
+        <!-- MENU -->
         <div class="tabs">
           <button class="tab-btn active" data-target="profile">Profile</button>
           <button class="tab-btn" data-target="experience">Experience</button>
@@ -614,7 +609,16 @@
                     rel="noopener noreferrer"
                   >
                     <i class="fa fa-linkedin"></i>
-                    Connect on LinkedIn
+                    LinkedIn
+                  </a>
+                  <a
+                    class="btn-project"
+                    href="https://github.com/amelia-iky"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa fa-github"></i>
+                    GitHub
                   </a>
                   <a
                     class="btn-project"
@@ -676,7 +680,7 @@
           </div>
         </section>
 
-        <!-- EDUCATION -->
+        <!-- EDUCATION (2 ITEMS ONLY) -->
         <section
           id="education"
           class="card-section fade-up"
@@ -726,7 +730,7 @@
           </div>
         </section>
 
-        <!-- PROJECTS -->
+        <!-- PROJECTS (4 ITEMS COMPLETE) -->
         <section
           id="projects"
           class="card-section fade-up"
@@ -734,7 +738,7 @@
         >
           <h2 class="section-title">Projects</h2>
           <div class="items">
-            <!-- EyeNemia -->
+            <!-- Project 1: EyeNemia -->
             <div class="item-card">
               <div class="item-header">
                 <div>
@@ -771,7 +775,7 @@
               </div>
             </div>
 
-            <!-- Art Space -->
+            <!-- Project 2: Art Space -->
             <div class="item-card">
               <div class="item-header">
                 <div>
@@ -799,7 +803,7 @@
               </div>
             </div>
 
-            <!-- Artelle Playlist -->
+            <!-- Project 3: Artelle Playlist -->
             <div class="item-card">
               <div class="item-header">
                 <div>
@@ -822,7 +826,7 @@
               </div>
             </div>
 
-            <!-- Vinolia Cell -->
+            <!-- Project 4: Vinolia Cell -->
             <div class="item-card">
               <div class="item-header">
                 <div>
@@ -846,32 +850,6 @@
                     for role-based access control.
                   </li>
                 </ul>
-              </div>
-            </div>
-
-            <!-- GitHub Link -->
-            <div class="item-card">
-              <div class="item-header">
-                <div>
-                  <div class="item-title">Source Code & Repositories</div>
-                  <div class="item-sub">GitHub Portfolio</div>
-                </div>
-                <div class="item-date">Updated</div>
-              </div>
-              <div class="item-body">
-                Explore the source code and documentation for all projects on my
-                GitHub profile:
-                <div class="project-links">
-                  <a
-                    class="btn-project"
-                    href="https://github.com/amelia-iky"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <i class="fa fa-github"></i>
-                    github.com/amelia-iky
-                  </a>
-                </div>
               </div>
             </div>
           </div>
@@ -1006,7 +984,6 @@
     </div>
 
     <script>
-      // scroll ke section
       document.querySelectorAll(".tab-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
           const targetId = btn.dataset.target;
@@ -1023,7 +1000,6 @@
         });
       });
 
-      // toggle day/night blue theme
       const body = document.body;
       const toggleBtn = document.getElementById("themeToggle");
 
