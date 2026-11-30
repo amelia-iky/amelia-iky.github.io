@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Amelia Rizky Yuniar</title>
+    <title>Amelia Rizky Yuniar | Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!-- Google Font -->
@@ -57,7 +57,7 @@
         );
 
         --card: #020617;
-        --card-dark: #020617;
+        --card-dark: #0f172a;
 
         --text-main: #e5f0ff;
         --text-muted: #94a3b8;
@@ -208,14 +208,14 @@
       }
 
       .hero .subtitle {
-        font-size: 18px;
+        font-size: 17px;
         font-weight: 500;
         margin-bottom: 16px;
         color: var(--accent);
       }
 
       .hero .description {
-        max-width: 680px;
+        max-width: 720px;
         margin: 0 auto;
         font-size: 14px;
         line-height: 1.8;
@@ -272,7 +272,7 @@
       .tabs {
         display: flex;
         justify-content: center;
-        gap: 28px;
+        gap: 24px;
         border-bottom: 1px solid rgba(191, 219, 254, 0.9);
         margin-bottom: 22px;
         padding: 0 4px;
@@ -292,10 +292,12 @@
         border: none;
         background: none;
         outline: none;
+        white-space: nowrap;
       }
 
       .tab-btn.active {
         color: #0f172a;
+        font-weight: 600;
       }
 
       body.night-theme .tab-btn {
@@ -318,14 +320,14 @@
       }
 
       .card-section {
-        margin-top: 26px;
+        margin-top: 28px;
         scroll-margin-top: 80px;
       }
 
       .section-title {
-        font-size: 24px;
+        font-size: 22px;
         font-weight: 700;
-        margin-bottom: 18px;
+        margin-bottom: 16px;
         color: #0f172a;
       }
 
@@ -344,7 +346,7 @@
         color: var(--text-main);
         border-radius: var(--radius-md);
         padding: 18px 20px;
-        box-shadow: 0 14px 28px rgba(15, 23, 42, 0.18);
+        box-shadow: 0 14px 28px rgba(15, 23, 42, 0.14);
       }
 
       .item-header {
@@ -364,6 +366,11 @@
         font-size: 13px;
         color: #2563eb;
         margin-top: 4px;
+        font-weight: 500;
+      }
+
+      body.night-theme .item-sub {
+        color: #60a5fa;
       }
 
       .item-date {
@@ -374,9 +381,18 @@
 
       .item-body {
         margin-top: 10px;
-        font-size: 13px;
+        font-size: 13.5px;
         color: var(--text-main);
         line-height: 1.7;
+      }
+
+      .item-body ul {
+        margin-top: 8px;
+        padding-left: 18px;
+      }
+
+      .item-body li {
+        margin-bottom: 4px;
       }
 
       /* PROJECT BUTTONS */
@@ -389,7 +405,7 @@
 
       .btn-project {
         font-size: 12px;
-        padding: 6px 12px;
+        padding: 6px 14px;
         border-radius: 999px;
         border: 1px solid #2563eb;
         background: #eff6ff;
@@ -398,7 +414,8 @@
         align-items: center;
         gap: 6px;
         transition: all 0.18s ease;
-        box-shadow: 0 10px 20px rgba(37, 99, 235, 0.35);
+        box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+        font-weight: 500;
       }
 
       .btn-project i {
@@ -417,17 +434,24 @@
       }
 
       /* SKILLS */
+      .skills-category-title {
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--accent);
+        margin: 14px 0 10px;
+      }
+
       .skills-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-        gap: 14px;
+        gap: 12px;
       }
 
       .skill {
         background: var(--card-dark);
-        padding: 14px 16px;
+        padding: 13px 16px;
         border-radius: var(--radius-md);
-        box-shadow: 0 12px 24px rgba(15, 23, 42, 0.16);
+        box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
       }
 
       .skill-header {
@@ -440,11 +464,6 @@
 
       .skill-name {
         font-weight: 500;
-      }
-
-      .skill-value {
-        color: #1d4ed8;
-        font-size: 12px;
       }
 
       .skill-bar {
@@ -495,7 +514,8 @@
           padding: 22px 14px 20px;
         }
         .tabs {
-          gap: 18px;
+          justify-content: flex-start;
+          gap: 16px;
           overflow-x: auto;
         }
       }
@@ -507,7 +527,7 @@
       <!-- HERO -->
       <header class="hero fade-up" style="animation-delay: 0.1s">
         <div class="avatar-wrapper">
-          <img src="images/profile.jpg" alt="Profile" />
+          <img src="images/profile.jpg" alt="Amelia Rizky Yuniar" />
           <button
             class="avatar-badge"
             id="themeToggle"
@@ -518,27 +538,31 @@
         </div>
 
         <h1>Amelia Rizky Yuniar</h1>
-        <div class="subtitle">Frontend Web Developer</div>
+        <div class="subtitle">
+          Information Systems Student · Business Development & Web Enthusiast
+        </div>
         <p class="description">
-          I'm a 6th-semester student at
-          <strong>Universitas Pendidikan Ganesha</strong>, majoring in
-          <strong>Information Systems</strong>. I have a strong interest in
-          <strong>Front-End Development</strong>, especially in creating
-          responsive and user-friendly web interfaces. I'm currently seeking
-          various training and learning opportunities to enhance my skills in
-          building clean, interactive, and accessible web experiences.
+          Seventh-semester undergraduate student in
+          <strong>Information Systems</strong> at
+          <strong>Universitas Pendidikan Ganesha</strong> with a strong passion
+          for education technology, external communication, and digital product
+          development. Proven leadership experience as
+          <strong>Head of Public Relations</strong> at BEM Faculty of
+          Engineering, combined with hands-on experience building responsive
+          web-based platforms.
         </p>
 
         <div class="socials">
-          <a href="https://github.com/amelia-iky" target="_blank"
+          <a href="https://github.com/amelia-iky" target="_blank" title="GitHub"
             ><i class="fa fa-github"></i
           ></a>
           <a
-            href="https://www.linkedin.com/in/amelia-rizky-yuniar-85a823284/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            href="https://www.linkedin.com/in/amelia-rizky-yuniar"
             target="_blank"
+            title="LinkedIn"
             ><i class="fa fa-linkedin"></i
           ></a>
-          <a href="mailto:lliameliia.2212@gmail.com"
+          <a href="mailto:lliameliia.2212@gmail.com" title="Email"
             ><i class="fa fa-envelope"></i
           ></a>
         </div>
@@ -549,6 +573,7 @@
         <!-- MENU (tab = scroll) -->
         <div class="tabs">
           <button class="tab-btn active" data-target="profile">Profile</button>
+          <button class="tab-btn" data-target="experience">Experience</button>
           <button class="tab-btn" data-target="education">Education</button>
           <button class="tab-btn" data-target="projects">Projects</button>
           <button class="tab-btn" data-target="skills">Skills</button>
@@ -562,61 +587,90 @@
         >
           <h2 class="section-title">Profile</h2>
           <div class="items">
-            <div class="item-card fade-up" style="animation-delay: 0.35s">
+            <div class="item-card">
               <div class="item-header">
                 <div>
-                  <div class="item-title">Frontend Web Developer</div>
+                  <div class="item-title">About Me</div>
                   <div class="item-sub">
                     Information Systems · Universitas Pendidikan Ganesha
                   </div>
                 </div>
+                <div class="item-date">Singaraja, Bali, Indonesia</div>
               </div>
               <div class="item-body">
-                I'm Amelia Rizky Yuniar, an Information Systems student with a
-                deep interest in
-                <strong>frontend web development</strong> and the process of
-                transforming ideas into clean, responsive, and interactive user
-                interfaces. I enjoy crafting web experiences that are not only
-                visually appealing but also functional and easy to use. My
-                development approach combines attention to UI details,
-                structured coding practices, and a strong understanding of user
-                experience. I actively sharpen my skills by learning modern web
-                technologies such as <strong>HTML</strong>,
-                <strong>CSS</strong>, <strong>JavaScript</strong>,
-                <strong>React.js</strong>, and <strong>Tailwind CSS</strong>,
-                while building real projects that involve integrating
-                interactive components, API data, and responsive layouts.
-                Through these projects, I have gained hands-on experience in
-                solving real frontend problems, improving interface
-                accessibility, and optimizing user interactions. I’m passionate
-                about continuous growth, exploring new tools, and delivering web
-                interfaces that are structured, intuitive, and enjoyable for
-                users across all devices.
-              </div>
-            </div>
-
-            <div class="item-card fade-up" style="animation-delay: 0.45s">
-              <div class="item-header">
-                <div>
-                  <div class="item-title">Portfolio</div>
-                  <div class="item-sub">Web-Based Portfolio</div>
-                </div>
-                <div class="item-date">Online</div>
-              </div>
-              <div class="item-body">
-                You can explore more about me, my projects, and my work through
-                my online portfolio.
-                <div class="project-links" style="margin-top: 10px">
+                I am a seventh-semester undergraduate student in
+                <strong>Information Systems</strong> at Universitas Pendidikan
+                Ganesha. I bridge technical product understanding with
+                <strong>external communication, stakeholder outreach, and event coordination</strong>.
+                Through my leadership role in student government and fullstack web
+                development training, I have developed strong adaptability,
+                prioritization skills, and the ability to collaborate across
+                teams to deliver impactful digital and community initiatives.
+                <div class="project-links">
                   <a
                     class="btn-project"
-                    href="https://drive.google.com/file/d/1r7XgM0CxNTkRNAibFmwQMREGiXuyT0O3/view?usp=drive_link"
+                    href="https://www.linkedin.com/in/amelia-rizky-yuniar"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <i class="fa fa-external-link"></i>
-                    Visit Portfolio
+                    <i class="fa fa-linkedin"></i>
+                    Connect on LinkedIn
+                  </a>
+                  <a
+                    class="btn-project"
+                    href="mailto:lliameliia.2212@gmail.com"
+                  >
+                    <i class="fa fa-envelope"></i>
+                    lliameliia.2212@gmail.com
                   </a>
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ORGANIZATIONAL EXPERIENCE -->
+        <section
+          id="experience"
+          class="card-section fade-up"
+          style="animation-delay: 0.4s"
+        >
+          <h2 class="section-title">Organizational Experience</h2>
+          <div class="items">
+            <div class="item-card">
+              <div class="item-header">
+                <div>
+                  <div class="item-title">
+                    Head of Public Relations Division
+                  </div>
+                  <div class="item-sub">
+                    Student Executive Board (BEM), Faculty of Engineering
+                  </div>
+                </div>
+                <div class="item-date">2024 – 2025</div>
+              </div>
+              <div class="item-body">
+                <ul>
+                  <li>
+                    Led the Public Relations division in planning and executing
+                    communication strategies for faculty-wide student programs.
+                  </li>
+                  <li>
+                    Served as Public Relations Coordinator for multiple major
+                    events, overseeing external outreach, stakeholder
+                    communication, and media partner coordination.
+                  </li>
+                  <li>
+                    Acted as Event Coordinator for social service initiatives,
+                    managing end-to-end execution for community engagement and
+                    charity programs.
+                  </li>
+                  <li>
+                    Organized and supported educational outreach activities,
+                    including IT teaching sessions for elementary school
+                    students and volunteer programs with orphanages.
+                  </li>
+                </ul>
               </div>
             </div>
           </div>
@@ -626,63 +680,47 @@
         <section
           id="education"
           class="card-section fade-up"
-          style="animation-delay: 0.55s"
+          style="animation-delay: 0.5s"
         >
           <h2 class="section-title">Education</h2>
           <div class="items">
-            <div class="item-card fade-up" style="animation-delay: 0.6s">
+            <div class="item-card">
               <div class="item-header">
                 <div>
                   <div class="item-title">
-                    Information System – Universitas Pendidikan Ganesha
+                    Universitas Pendidikan Ganesha
                   </div>
-                  <div class="item-sub">Information Systems</div>
+                  <div class="item-sub">
+                    Bachelor of Information Systems (Undergraduate Student)
+                  </div>
                 </div>
                 <div class="item-date">
-                  August 2023 – July 2027 (Expected Graduation)
+                  August 2023 – July 2027 (Expected)
                 </div>
               </div>
               <div class="item-body">
-                Studying <strong>Information Systems</strong> with a focus on
-                frontend web development and building responsive user
-                interfaces.
+                Completed core coursework in algorithms and programming, data
+                structures, object-oriented programming, database design and
+                management, software engineering, web-based programming,
+                framework-based web development, information system security, and
+                data mining.
               </div>
             </div>
 
-            <div class="item-card fade-up" style="animation-delay: 0.7s">
+            <div class="item-card">
               <div class="item-header">
                 <div>
-                  <div class="item-title">
-                    Fullstack Web Developer – Dicoding Indonesia
-                  </div>
-                  <div class="item-sub">Fullstack Web Development</div>
+                  <div class="item-title">Dicoding Academy</div>
+                  <div class="item-sub">Fullstack Web Developer</div>
                 </div>
                 <div class="item-date">February 2026 – June 2026</div>
               </div>
               <div class="item-body">
-                Studied fundamental programming logic, basic web development,
-                and cloud computing concepts. The training includes learning
-                HTML and CSS for web interface development, introduction to
-                cloud and generative AI on AWS, and preparation for modern web
-                application development using JavaScript and front-end
-                technologies.
-              </div>
-            </div>
-
-            <div class="item-card fade-up" style="animation-delay: 0.7s">
-              <div class="item-header">
-                <div>
-                  <div class="item-title">
-                    Mathematics and Sciences – SMA Negeri 1 Muncar
-                  </div>
-                  <div class="item-sub">Mathematics and Sciences</div>
-                </div>
-                <div class="item-date">August 2020 – Mei 2023</div>
-              </div>
-              <div class="item-body">
-                Learned fundamental science subjects such as Mathematics,
-                Physics, Chemistry, and Biology, while strengthening analytical
-                and problem-solving skills.
+                Completed professional training in programming logic, basic web
+                development, and cloud fundamentals. Covered HTML and CSS for
+                building web interfaces, introduction to cloud computing and
+                generative AI using AWS, and modern web development using
+                JavaScript and front-end frameworks.
               </div>
             </div>
           </div>
@@ -692,107 +730,137 @@
         <section
           id="projects"
           class="card-section fade-up"
-          style="animation-delay: 0.8s"
+          style="animation-delay: 0.6s"
         >
           <h2 class="section-title">Projects</h2>
           <div class="items">
+            <!-- EyeNemia -->
+            <div class="item-card">
+              <div class="item-header">
+                <div>
+                  <div class="item-title">EyeNemia</div>
+                  <div class="item-sub">
+                    Web-Based Anemia Screening Platform (React & Tailwind CSS)
+                  </div>
+                </div>
+                <div class="item-date">June 2026</div>
+              </div>
+              <div class="item-body">
+                <ul>
+                  <li>
+                    Developed a web-based anemia screening platform that enables
+                    users to assess anemia risk through a guided multi-step
+                    workflow (personal data, health questionnaire, and
+                    conjunctival image upload).
+                  </li>
+                  <li>
+                    Integrated frontend interfaces with backend APIs and machine
+                    learning prediction services to provide real-time anemia risk
+                    assessments.
+                  </li>
+                  <li>
+                    Implemented user authentication (registration, login,
+                    logout, profile management) alongside result and history
+                    tracking pages.
+                  </li>
+                  <li>
+                    Built responsive UI components using React and Tailwind CSS
+                    for seamless usability across desktop and mobile devices.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
             <!-- Art Space -->
-            <div class="item-card fade-up" style="animation-delay: 0.85s">
+            <div class="item-card">
               <div class="item-header">
                 <div>
                   <div class="item-title">Art Space</div>
-                  <div class="item-sub">Web-Based Art Platform</div>
+                  <div class="item-sub">Web-Based Digital Artwork Platform</div>
                 </div>
                 <div class="item-date">November 2025</div>
               </div>
               <div class="item-body">
-                Developed a web-based platform for displaying, uploading, and
-                managing digital artwork. Implemented:
-                <ul style="margin-top: 8px; padding-left: 18px">
-                  <li>Artwork upload and management features.</li>
+                <ul>
                   <li>
-                    User interaction such as likes and artwork exploration.
-                  </li>
-                  <li>Integration of videos from YouTube.</li>
-                  <li>
-                    User and artist profile pages with artwork and video spaces.
+                    Developed a web-based platform for displaying, uploading,
+                    and managing digital artwork.
                   </li>
                   <li>
-                    Authentication system (login, registration, logout) and user
-                    data management.
+                    Implemented user interaction features including likes,
+                    artwork uploads, YouTube video integration, and artist
+                    profile pages.
                   </li>
                   <li>
-                    Responsive and user-friendly UI for better user experience.
+                    Built a complete user authentication and data management
+                    system with a responsive UI.
                   </li>
                 </ul>
               </div>
             </div>
 
             <!-- Artelle Playlist -->
-            <div class="item-card fade-up" style="animation-delay: 0.95s">
+            <div class="item-card">
               <div class="item-header">
                 <div>
                   <div class="item-title">Artelle Playlist</div>
-                  <div class="item-sub">Playlist Web Application</div>
+                  <div class="item-sub">Web-Based Playlist Application</div>
                 </div>
                 <div class="item-date">July 2025</div>
               </div>
               <div class="item-body">
-                Developed a web-based playlist website that enables users to:
-                <ul style="margin-top: 8px; padding-left: 18px">
-                  <li>Create, read, edit, and delete (CRUD) playlists.</li>
+                <ul>
                   <li>
-                    Click each playlist to directly open the associated YouTube
-                    video.
+                    Developed a playlist web application allowing users to
+                    create, read, edit, and delete (CRUD) curated playlists.
                   </li>
                   <li>
-                    View playlists with pagination for structured and efficient
-                    display.
+                    Integrated direct linking to associated YouTube videos and
+                    implemented pagination for structured content browsing.
                   </li>
                 </ul>
               </div>
             </div>
 
             <!-- Vinolia Cell -->
-            <div class="item-card fade-up" style="animation-delay: 1.05s">
+            <div class="item-card">
               <div class="item-header">
                 <div>
                   <div class="item-title">Vinolia Cell</div>
-                  <div class="item-sub">Mobile Phone Repair Service UI</div>
+                  <div class="item-sub">
+                    Mobile Phone Repair Service Management UI
+                  </div>
                 </div>
                 <div class="item-date">April 2025</div>
               </div>
               <div class="item-body">
-                Designed and developed a responsive web-based user interface for
-                a mobile phone repair service system, including:
-                <ul style="margin-top: 8px; padding-left: 18px">
+                <ul>
                   <li>
-                    A repair request form for users to fill in information,
-                    select service types, and submit requests.
+                    Developed a responsive web interface for a mobile phone
+                    repair service system featuring a structured service request
+                    form.
                   </li>
                   <li>
-                    Real-time repair status display such as “Order Received”,
-                    “In Progress”, and “Completed”.
-                  </li>
-                  <li>
-                    Protected Routes on the sidebar to restrict access to
-                    specific pages based on user privileges.
+                    Implemented real-time repair status tracking ("Order
+                    Received," "In Progress," "Completed") and Protected Routes
+                    for role-based access control.
                   </li>
                 </ul>
               </div>
             </div>
 
-            <!-- GitHub & Portfolio Links -->
-            <div class="item-card fade-up" style="animation-delay: 1.15s">
+            <!-- GitHub Link -->
+            <div class="item-card">
               <div class="item-header">
                 <div>
-                  <div class="item-title">GitHub & Portfolio Links</div>
-                  <div class="item-sub">Online Projects</div>
+                  <div class="item-title">Source Code & Repositories</div>
+                  <div class="item-sub">GitHub Portfolio</div>
                 </div>
-                <div class="item-date">Always Updated</div>
+                <div class="item-date">Updated</div>
               </div>
               <div class="item-body">
-                You can see all of my projects and code here:
+                Explore the source code and documentation for all projects on my
+                GitHub profile:
                 <div class="project-links">
                   <a
                     class="btn-project"
@@ -801,7 +869,7 @@
                     rel="noopener noreferrer"
                   >
                     <i class="fa fa-github"></i>
-                    GitHub Profile
+                    github.com/amelia-iky
                   </a>
                 </div>
               </div>
@@ -813,61 +881,115 @@
         <section
           id="skills"
           class="card-section fade-up"
-          style="animation-delay: 1.25s"
+          style="animation-delay: 0.7s"
         >
-          <h2 class="section-title">Skills</h2>
+          <h2 class="section-title">Skills & Tools</h2>
+
+          <div class="skills-category-title">
+            Business, Communication & Productivity
+          </div>
           <div class="skills-grid">
-            <div class="skill fade-up" style="animation-delay: 1.3s">
+            <div class="skill">
               <div class="skill-header">
-                <span class="skill-name">HTML</span>
+                <span class="skill-name">Public Speaking & External Outreach</span>
               </div>
               <div class="skill-bar">
-                <div class="skill-fill" style="width: 100%"></div>
+                <div class="skill-fill" style="width: 95%"></div>
               </div>
             </div>
 
-            <div class="skill fade-up" style="animation-delay: 1.35s">
+            <div class="skill">
               <div class="skill-header">
-                <span class="skill-name">CSS</span>
+                <span class="skill-name">Stakeholder & Partner Coordination</span>
               </div>
               <div class="skill-bar">
-                <div class="skill-fill" style="width: 100%"></div>
+                <div class="skill-fill" style="width: 92%"></div>
               </div>
             </div>
 
-            <div class="skill fade-up" style="animation-delay: 1.4s">
+            <div class="skill">
+              <div class="skill-header">
+                <span class="skill-name">Time Management & Prioritization</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 95%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-header">
+                <span class="skill-name">Google Workspace (Docs, Sheets, Slides)</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 95%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-header">
+                <span class="skill-name">LinkedIn & Job Platforms</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-header">
+                <span class="skill-name">English (Spoken & Written)</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-category-title" style="margin-top: 22px">
+            Technical & Design
+          </div>
+          <div class="skills-grid">
+            <div class="skill">
+              <div class="skill-header">
+                <span class="skill-name">HTML & CSS</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 95%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
               <div class="skill-header">
                 <span class="skill-name">JavaScript</span>
               </div>
               <div class="skill-bar">
-                <div class="skill-fill" style="width: 100%"></div>
+                <div class="skill-fill" style="width: 90%"></div>
               </div>
             </div>
 
-            <div class="skill fade-up" style="animation-delay: 1.45s">
+            <div class="skill">
               <div class="skill-header">
                 <span class="skill-name">React.js</span>
               </div>
               <div class="skill-bar">
-                <div class="skill-fill" style="width: 100"></div>
+                <div class="skill-fill" style="width: 88%"></div>
               </div>
             </div>
 
-            <div class="skill fade-up" style="animation-delay: 1.45s">
-              <div class="skill-header">
-                <span class="skill-name">UI/UX Design</span>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-fill" style="width: 100"></div>
-              </div>
-            </div>
-
-            <div class="skill fade-up" style="animation-delay: 1.5s">
+            <div class="skill">
               <div class="skill-header">
                 <span class="skill-name">Tailwind CSS</span>
               </div>
               <div class="skill-bar">
-                <div class="skill-fill" style="width: 100%"></div>
+                <div class="skill-fill" style="width: 92%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-header">
+                <span class="skill-name">UI/UX Design</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 90%"></div>
               </div>
             </div>
           </div>
@@ -875,9 +997,11 @@
       </section>
 
       <!-- FOOTER -->
-      <footer class="fade-up" style="animation-delay: 1.6s">
-        <div class="name">Developed by Amelia Rizky Yuniar © 2025</div>
-        <div class="contact">Singaraja, Bali</div>
+      <footer class="fade-up" style="animation-delay: 0.8s">
+        <div class="name">Amelia Rizky Yuniar © 2026</div>
+        <div class="contact">
+          Singaraja, Bali · +62 881-0262-41853 · lliameliia.2212@gmail.com
+        </div>
       </footer>
     </div>
 
